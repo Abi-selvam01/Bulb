@@ -1,0 +1,25 @@
+
+.btn{
+    margin-top: 10px;
+    display: flex;
+    justify-content:space-evenly;
+}
+#btn1{
+     height:50px;
+    width:100px;
+    border-radius: 50px;
+    background:rgba(126, 252, 0, 0.481);
+
+}
+
+#btn2{
+     height:50px;
+    width:100px;
+    border-radius: 50px;
+   background:rgba(126, 252, 0, 0.481);
+    
+}
+.img{
+      height: 450px;
+      width:250px;
+}
